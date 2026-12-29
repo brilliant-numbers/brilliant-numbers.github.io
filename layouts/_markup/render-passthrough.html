@@ -1,0 +1,2 @@
+{{- $opts := dict "displayMode" (eq .Type "block") "throwOnError" false "output" "htmlAndMathml" -}}
+{{- transform.ToMath .Inner $opts -}}{{- if eq .Type "inline" }}{{ "<!--m-->" | safeHTML }}{{ end -}}

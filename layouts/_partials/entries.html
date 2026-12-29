@@ -1,0 +1,12 @@
+{{- $p := .Paginate .RegularPages.ByDate.Reverse }}
+<div class="entries">
+	{{- range $p.Pages }}
+	<article class="entry">
+		<h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+		{{ partial "entry-meta.html" . }}
+		<div class="markdown">{{ .Summary }}</div>
+		<p><a href="{{ .RelPermalink }}" aria-label="Read more: {{ .Title }}">Read More</a></p>
+	</article>
+	{{- end }}
+</div>
+{{ partial "paginator.html" . }}

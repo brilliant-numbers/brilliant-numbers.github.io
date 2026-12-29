@@ -1,0 +1,6 @@
+<div class="meta">
+	<span class="date">{{ .Date.Format "Jan 2, 2006" }}{{ if .Draft }} <span class="draft-label">DRAFT</span>{{ end }}</span>
+	{{- with .GetTerms "tags" }}
+	<span class="post-tags">Tags: <span class="tags">{{ range . }}<a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}</span></span>
+	{{- end }}
+</div>

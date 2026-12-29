@@ -1,0 +1,94 @@
+/* Small additions on top of the Ezhil theme. */
+body { background: #fff; }
+.markdown { overflow-wrap: break-word; }
+.markdown::after { content: ""; display: block; clear: both; }
+.markdown h1 { margin-top: 0.6em; }
+.markdown h3 { font-size: 1.3rem; font-weight: 300; margin-bottom: 0; }
+.markdown ul { list-style: disc outside; padding-left: 1.6em; }
+.markdown li { margin-bottom: 6px; }
+.where { color: #666; margin: 4px 0 0; }
+b, strong { font-weight: 500; }
+
+.photo { float: right; width: 230px; margin: 6px 0 24px 36px; }
+.photo-wide { width: 290px; }
+.photo img { width: 100%; height: auto; margin: 0; border-radius: 4px; }
+.photo figcaption { color: #666; font-size: 0.75rem; margin-top: 6px; }
+
+.entry { margin-bottom: 48px; }
+.entry h2 { margin-bottom: 0.4em; }
+.entry .markdown h2 { font-size: 1.6rem; }
+.entry > .meta { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 15px; font-size: 0.75rem; color: #666; margin-bottom: 24px; }
+.entry .tags a { display: inline-block; border: 1px solid #a00; border-radius: 4px; padding: 0 6px; margin: 0 0 0 6px; line-height: 20px; }
+.draft-label { color: #a00; background: #f9f2f4; border-radius: 4px; padding: 2px 4px; font-family: "Ubuntu", sans-serif; font-size: 0.7rem; }
+.footer { color: #666; }
+
+/* Long formulas scroll inside their own box on small screens. */
+.katex-display { overflow-x: auto; overflow-y: hidden; padding: 4px 0; }
+
+@media (max-width: 767px) {
+  .markdown h1, h1 { font-size: 2.2rem; }
+  .header nav ul.flat li { margin-right: 14px; }
+  .header nav ul.flat li { margin-top: 6px; }
+  .header nav a { display: inline-block; padding: 4px 0; }
+  .photo, .photo-wide { float: none; width: 100%; max-width: 340px; margin: 0 auto 24px; }
+}
+
+.post-video { display: block; width: 100%; max-width: 320px; margin: 0 auto 28px; border-radius: 4px; background: #000; }
+
+/* Comments */
+.comments { border-top: 1px solid #f4f4f4; padding-top: 10px; }
+.comments h2 { font-size: 1.6rem; }
+.c-help { color: #666; font-size: 0.875rem; }
+.comments input, .comments textarea { display: block; box-sizing: border-box; width: 100%; font: inherit; color: #333; background: #fff; border: 1px solid #bbb; border-radius: 4px; padding: 8px 10px; margin: 0 0 10px; }
+.comments input { max-width: 320px; }
+.comments input:focus-visible, .comments textarea:focus-visible, .comments button:focus-visible { outline: 2px solid #a00; outline-offset: 1px; }
+.c-trap { position: absolute; left: -9999px; }
+.c-preview { border-left: 3px solid #ddd; padding: 4px 12px; margin-bottom: 10px; }
+.c-preview, .c-body { white-space: pre-wrap; overflow-wrap: anywhere; }
+.c-preview .katex, .c-body .katex { overflow-wrap: normal; }
+.c-submit { font: inherit; color: #fff; background: #a00; border: 0; border-radius: 4px; padding: 8px 16px; cursor: pointer; }
+.c-submit:disabled { opacity: 0.5; }
+.c-msg { color: #a00; font-size: 0.875rem; margin-left: 8px; }
+.c-status { color: #666; margin-top: 28px; }
+.c-item { margin: 22px 0 0; }
+.c-child { margin-left: 8px; padding-left: 16px; border-left: 1px solid #ddd; }
+.c-deep { margin-left: 0; padding-left: 0; border-left: 0; }
+.c-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+.c-name { font-weight: 500; }
+.c-author { color: #a00; border: 1px solid #a00; border-radius: 4px; padding: 0 6px; font-size: 0.75rem; }
+.c-date, .c-gone { color: #666; font-size: 0.8rem; }
+.c-body { margin: 4px 0; }
+.c-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 8px; }
+.c-vote, .c-link { font: inherit; font-size: 0.8rem; background: none; border: 0; padding: 6px 8px; cursor: pointer; color: #666; }
+.c-vote:first-child { padding-left: 0; }
+.c-link { color: #a00; }
+.c-vote.on { color: #a00; font-weight: 500; }
+.c-owner { margin-top: 24px; font-size: 0.875rem; color: #666; }
+
+/* Line figures in posts */
+.entry .markdown img[src$=".svg"] { width: 100%; max-width: 420px; height: auto; margin: 20px auto; }
+
+/* Long posts and their tabs */
+.longform { line-height: 1.75; }
+.longform p { margin: 0 0 1.15em; }
+.longform h3 { font-size: 1.45rem; margin: 2em 0 0.7em; }
+.longform .katex-display { margin: 1.4em 0; }
+.longform li { margin-bottom: 10px; }
+.tabs { display: flex; flex-wrap: wrap; gap: 0 26px; margin: 8px 0 34px; border-bottom: 1px solid #ddd; scroll-margin-top: 12px; }
+.tabs button { font: inherit; color: #a00; background: none; border: 0; border-bottom: 2px solid transparent; margin-bottom: -1px; padding: 10px 0; cursor: pointer; }
+.tabs button:hover { border-bottom-color: #ddd; }
+.tabs button[aria-selected="true"] { color: #333; border-bottom-color: #a00; }
+.subtabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 26px 0 30px; scroll-margin-top: 12px; }
+.subtabs button { font: inherit; font-size: 0.95rem; line-height: 1; color: #a00; background: #fff; border: 1px solid #a00; border-radius: 4px; min-width: 48px; padding: 12px 10px; cursor: pointer; }
+.subtabs button[aria-selected="true"] { color: #fff; background: #a00; }
+.tabs button:focus-visible, .subtabs button:focus-visible, .tab-next:focus-visible { outline: 2px solid #a00; outline-offset: 2px; }
+.tab-next { display: block; font: inherit; color: #a00; background: none; border: 0; padding: 12px 0; margin: 28px 0 0 auto; cursor: pointer; }
+.tab-next:hover { text-decoration: underline; }
+.tabbed > .tab-panel > h2 { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); }
+.tabbed > .tab-panel:not(.problems) > h3:first-of-type { margin-top: 0; }
+.tabbed .problems h3 { margin-top: 0; }
+.tabbed .problems h3 + p { background: #fafafa; border-left: 3px solid #a00; padding: 14px 18px; margin-bottom: 1.6em; }
+@media screen { .tabbed .tab-off { display: none; } }
+@media print { .tabs, .subtabs, .tab-next { display: none; } }
+.problems:has(> .tab-panel.tab-off:nth-last-child(2)) > .tab-next { display: none; }
+@media (max-width: 767px) { .tabs { gap: 0 12px; justify-content: space-between; } .tabs button { font-size: 0.84rem; } }

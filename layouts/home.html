@@ -1,0 +1,7 @@
+{{ define "main" }}
+<div class="markdown">
+	<h1>{{ .Title }}</h1>
+	{{ partial "photo.html" . }}
+	{{ .Content }}
+</div>
+{{ end }}

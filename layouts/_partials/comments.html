@@ -1,0 +1,22 @@
+{{- with .Site.Params.commentsAPI }}
+<section id="comments" class="comments" data-api="{{ . }}" data-post="{{ $.File.ContentBaseName | urlize }}">
+	<h2>Comments</h2>
+	<p>Found a gap, a shorter proof or a different idea? I’d love to read it. Leave your name or a nickname and join in.</p>
+	<p class="c-help">You can write maths in LaTeX. Use <code>$x^2$</code> for maths in a sentence and <code>$$x^2$$</code> for maths on its own line. A preview appears as you type.</p>
+	<form novalidate>
+		<input name="name" type="text" maxlength="40" placeholder="Name or nickname" aria-label="Name or nickname" autocomplete="nickname" required>
+		<textarea name="body" rows="4" maxlength="4000" placeholder="Your comment" aria-label="Your comment" required></textarea>
+		<div class="c-trap" aria-hidden="true"><input name="website" type="text" tabindex="-1" autocomplete="off"></div>
+		<div class="c-preview" aria-label="Preview" hidden></div>
+		<button type="submit" class="c-submit">Post comment</button>
+		<span class="c-msg" role="alert"></span>
+	</form>
+	<p class="c-status" role="status">Loading comments…</p>
+	<div class="c-list"></div>
+	<div class="c-owner"></div>
+	<noscript><p>Comments need JavaScript.</p></noscript>
+</section>
+<script defer src="{{ "katex/katex.min.js" | relURL }}"></script>
+<script defer src="{{ "katex/auto-render.min.js" | relURL }}"></script>
+<script defer src="{{ "js/comments.js" | relURL }}"></script>
+{{- end }}

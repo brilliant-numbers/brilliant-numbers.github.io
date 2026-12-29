@@ -1,0 +1,14 @@
+{{ define "main" }}
+<article class="entry">
+	<h1>{{ .Title }}</h1>
+	{{ partial "entry-meta.html" . }}
+	{{- with .Params.video }}
+	<video class="post-video" controls playsinline preload="metadata"{{ with $.Params.poster }} poster="{{ . | relURL }}"{{ end }} aria-label="{{ $.Params.videoLabel | default $.Title }}">
+		<source src="{{ . | relURL }}" type="video/mp4">
+	</video>
+	{{- end }}
+	<div class="markdown{{ if .Params.tabs }} longform{{ end }}"{{ if .Params.tabs }} data-tabs{{ end }}>{{ .Content | replaceRE "<!--m-->([,.;:?!)])" "&#8288;$1" | replaceRE "<!--m-->" "" | safeHTML }}</div>
+</article>
+{{ if .Params.tabs }}<script defer src="{{ "js/tabs.js" | relURL }}"></script>{{ end }}
+{{ partial "comments.html" . }}
+{{ end }}

@@ -1,0 +1,11 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+{{ .Content }}
+{{- range .RegularPages.ByDate.Reverse }}
+<article class="entry">
+	<h2><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ if .Draft }} <span class="draft-label">DRAFT</span>{{ end }}</h2>
+	<div class="markdown">{{ .Summary }}</div>
+	<p><a href="{{ .RelPermalink }}" aria-label="Read more: {{ .Title }}">Read More</a></p>
+</article>
+{{- end }}
+{{ end }}

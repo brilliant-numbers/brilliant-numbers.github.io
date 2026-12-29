@@ -1,0 +1,6 @@
+{{- with .Params.photo }}
+<figure class="photo{{ if $.Params.wide }} photo-wide{{ end }}">
+	<img src="{{ . | relURL }}" alt="{{ $.Params.alt }}">
+	{{- with $.Params.caption }}<figcaption>{{ . }}</figcaption>{{ end }}
+</figure>
+{{- end }}
