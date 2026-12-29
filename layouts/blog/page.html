@@ -2,6 +2,9 @@
 <article class="entry">
 	<h1>{{ .Title }}</h1>
 	{{ partial "entry-meta.html" . }}
+	{{- if .Site.Params.commentsAPI }}
+	<p class="c-jump"><a href="#comments">Join the discussion <span aria-hidden="true">↓</span></a></p>
+	{{- end }}
 	{{- with .Params.video }}
 	<video class="post-video" controls playsinline preload="metadata"{{ with $.Params.poster }} poster="{{ . | relURL }}"{{ end }} aria-label="{{ $.Params.videoLabel | default $.Title }}">
 		<source src="{{ . | relURL }}" type="video/mp4">

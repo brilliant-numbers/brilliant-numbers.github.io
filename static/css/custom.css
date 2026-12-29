@@ -126,3 +126,9 @@ body { background: transparent; }
 .maths-toggle:hover { text-decoration: underline; }
 .maths-toggle:focus-visible { outline: 2px solid #a00; outline-offset: 2px; }
 @media print { .maths-bg, .maths-toggle { display: none; } }
+
+/* Link to the comments at the top of a post */
+.c-jump { margin: -8px 0 26px; }
+.c-jump a { display: inline-block; border: 1px solid #a00; border-radius: 4px; padding: 6px 12px; font-size: 0.9rem; }
+.c-jump a:hover { background: #a00; color: #fff; text-decoration: none; }
+.comments { scroll-margin-top: 16px; }

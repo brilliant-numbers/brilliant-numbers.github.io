@@ -163,6 +163,8 @@
       list.replaceChildren.apply(list, top.map(function (c) { return draw(c, kids, 0); }));
       var n = d.comments.filter(function (c) { return !c.deleted; }).length;
       note.textContent = n ? n + (n === 1 ? " comment" : " comments") : "No comments yet. Be the first!";
+      var jump = document.querySelector(".c-jump a");
+      if (jump) jump.firstChild.textContent = (n ? n + (n === 1 ? " comment" : " comments") + ". Join the discussion" : "Be the first to comment") + " ";
       ownerBar();
     }).catch(function (e) {
       if (e.status === 401 && key) { key = ""; save("c-owner", ""); ownerBar(); note.textContent = e.message; return; }
