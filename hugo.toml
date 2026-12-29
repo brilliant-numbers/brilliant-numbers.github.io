@@ -21,7 +21,7 @@ disableKinds = ["taxonomy"]
   disableThemeSwitcher = true
   customCSS = ["css/custom.css"]
   mathsBackground = true   # false turns off the floating symbols
-  commentsAPI = ""   # paste your Worker address here to turn comments on (see comments/SETUP.md)
+  commentsAPI = "https://blog-comments.mofifoluwaakinola743.workers.dev"   # paste your Worker address here to turn comments on (see comments/SETUP.md)
 
 [outputs]
   home = ["html"]
