@@ -92,3 +92,27 @@ b, strong { font-weight: 500; }
 @media print { .tabs, .subtabs, .tab-next { display: none; } }
 .problems:has(> .tab-panel.tab-off:nth-last-child(2)) > .tab-next { display: none; }
 @media (max-width: 767px) { .tabs { gap: 0 12px; justify-content: space-between; } .tabs button { font-size: 0.84rem; } }
+
+/* Roomier text and tighter gaps, so pages feel fuller on wide screens */
+@media (min-width: 768px) {
+  body { font-size: 17px; }
+  .wrapper, .container { max-width: 860px; }
+  .container { margin-top: 36px; }
+  .header { margin-bottom: 0; }
+  .markdown:not(.longform) h1 { margin: 0.5em 0 0.4em; }
+  .markdown:not(.longform) h2 { margin: 1.1em 0 0.4em; }
+  .markdown:not(.longform) h3 { margin-top: 1.1em; }
+  .photo { width: 270px; }
+  .photo-wide { width: 330px; }
+}
+.markdown:not(.longform) ul { margin: 0.5em 0 0.9em; }
+.markdown:not(.longform) li, .post .markdown:not(.longform) ul li { margin-bottom: 3px; }
+
+/* Latest posts on Home */
+.latest { margin-top: 1.6em; }
+.latest h2 { margin: 0 0 0.5em; }
+.latest article { border-top: 1px solid #eee; padding: 14px 0; }
+.latest h3 { font-size: 1.35rem; font-weight: 300; margin: 0; }
+.latest p { margin: 4px 0 0; }
+.latest-date { color: #666; font-size: 0.8rem; }
+.latest > p { margin-top: 6px; }
