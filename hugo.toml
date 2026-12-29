@@ -15,7 +15,7 @@ disableKinds = ["taxonomy"]
   homeTitle = "Mofifoluwa (Mofi) Akinola | Mathematics at Princeton"
   description = "Mofifoluwa Akinola (Mofi Akinola) studies mathematics at Princeton University. Gold medalist, 2025 Pan-African Mathematics Olympiad. Blog, contests and coursework."
   alternateNames = ["Mofi Akinola", "Mofi", "Akinola Mofifoluwa"]
-  googleVerification = ""   # paste the code from Google Search Console here (see README.md)
+  googleVerification = "<meta name="google-site-verification" content="IXFiG1qBfEQAAkXG0xfSsaRn7oL7gYleRnO5vInKbTk" />"   # paste the code from Google Search Console here (see README.md)
   images = ["images/home.jpg"]
   mode = "light"
   disableThemeSwitcher = true
