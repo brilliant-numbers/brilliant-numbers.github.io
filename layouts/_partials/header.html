@@ -27,6 +27,7 @@
 	<link rel="stylesheet" type="text/css" href="{{ . | relURL }}" />
 	{{- end }}
 	{{- if .Site.Params.mathsBackground }}
+	{{ partialCached "maths-formulas.html" . }}
 	<script defer src="{{ "js/background.js" | relURL }}"></script>
 	{{- end }}
 	{{- $mode := .Site.Params.mode | default "light" }}

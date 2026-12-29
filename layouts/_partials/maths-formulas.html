@@ -1,0 +1,30 @@
+{{- /* Formulas that float up the sides of the page. Add or remove lines freely: one LaTeX formula per line, in backticks. */ -}}
+{{- $formulas := slice
+  `e^{i\pi}+1=0`
+  `\displaystyle\sum_{n=1}^{\infty}\frac1{n^2}=\frac{\pi^2}{6}`
+  `\displaystyle\int_{-\infty}^{\infty}e^{-x^2}\,dx=\sqrt{\pi}`
+  `a^{p-1}\equiv1\pmod p`
+  `\displaystyle\sum_{k=0}^{n}\binom nk=2^n`
+  `n!\sim\sqrt{2\pi n}\left(\tfrac ne\right)^n`
+  `|\langle u,v\rangle|\le\|u\|\,\|v\|`
+  `V-E+F=2`
+  `\displaystyle\zeta(s)=\prod_p\frac1{1-p^{-s}}`
+  `\displaystyle\frac{S_n-n\mu}{\sigma\sqrt n}\xrightarrow{d}N(0,1)`
+  `R(3,3)=6`
+  `\displaystyle\varphi(n)=n\prod_{p\mid n}\left(1-\frac1p\right)`
+  `\displaystyle P(A\mid B)=\frac{P(B\mid A)\,P(A)}{P(B)}`
+  `\displaystyle\oint_\gamma f(z)\,dz=0`
+  `\displaystyle\lim_{n\to\infty}\left(1+\frac xn\right)^n=e^x`
+  `F_{n+1}F_{n-1}-F_n^2=(-1)^n`
+  `\mathbb E[X+Y]=\mathbb E[X]+\mathbb E[Y]`
+  `dX_t=\mu\,dt+\sigma\,dW_t`
+  `\det(AB)=\det A\,\det B`
+  `\forall\varepsilon>0\ \exists\delta>0`
+  `|A\cup B|=|A|+|B|-|A\cap B|`
+  `\gcd(a,b)=ax+by`
+  `\displaystyle\frac{d}{dx}\int_a^x f(t)\,dt=f(x)`
+  `2^{\aleph_0}>\aleph_0`
+-}}
+<template id="maths-formulas">
+{{- range $formulas }}<div>{{ transform.ToMath . (dict "output" "html" "throwOnError" false) }}</div>{{ end -}}
+</template>

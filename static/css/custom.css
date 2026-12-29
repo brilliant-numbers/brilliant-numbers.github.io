@@ -120,7 +120,8 @@ b, strong { font-weight: 500; }
 /* Floating maths background (static/js/background.js) */
 html { background: #fff; }
 body { background: transparent; }
-.maths-bg { position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
+.maths-bg { position: fixed; top: 0; left: 0; width: 100%; height: 100%; overflow: hidden; z-index: -1; pointer-events: none; user-select: none; }
+.maths-bg > div { position: absolute; top: 0; left: 0; width: max-content; white-space: nowrap; line-height: 1.2; }
 .maths-toggle { float: left; font: inherit; color: #666; background: none; border: 0; padding: 0; cursor: pointer; }
 .maths-toggle:hover { text-decoration: underline; }
 .maths-toggle:focus-visible { outline: 2px solid #a00; outline-offset: 2px; }
