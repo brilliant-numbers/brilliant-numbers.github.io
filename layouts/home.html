@@ -4,4 +4,17 @@
 	{{ partial "photo.html" . }}
 	{{ .Content }}
 </div>
+{{- with where .Site.RegularPages "Section" "blog" }}
+<section class="latest">
+	<h2>Latest posts</h2>
+	{{- range first 3 .ByDate.Reverse }}
+	<article>
+		<h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+		<p class="latest-date">{{ .Date.Format "Jan 2, 2006" }}</p>
+		<div>{{ .Summary }}</div>
+	</article>
+	{{- end }}
+	<p><a href="{{ "blog/" | relURL }}">All posts</a></p>
+</section>
+{{- end }}
 {{ end }}
