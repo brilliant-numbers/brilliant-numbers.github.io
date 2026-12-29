@@ -26,6 +26,9 @@
 	{{- range .Site.Params.customCSS }}
 	<link rel="stylesheet" type="text/css" href="{{ . | relURL }}" />
 	{{- end }}
+	{{- if .Site.Params.mathsBackground }}
+	<script defer src="{{ "js/background.js" | relURL }}"></script>
+	{{- end }}
 	{{- $mode := .Site.Params.mode | default "light" }}
 	{{- $switcher := not .Site.Params.disableThemeSwitcher }}
 	{{- if or (in (slice "auto" "dark") $mode) $switcher }}

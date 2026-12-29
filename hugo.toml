@@ -20,6 +20,7 @@ disableKinds = ["taxonomy"]
   mode = "light"
   disableThemeSwitcher = true
   customCSS = ["css/custom.css"]
+  mathsBackground = true   # false turns off the floating symbols
   commentsAPI = ""   # paste your Worker address here to turn comments on (see comments/SETUP.md)
 
 [outputs]
