@@ -11,7 +11,7 @@ summary: "Ten bananas, four sessions, and what I tried on each problem."
 
 ### Before the exam
 
-I had stocked up on about ten bananas from the Mathey dining hall the day before, partly because I suspected I wouldn't be able to get any food during the exam. As it turned out, ten bananas were nowhere near enough.
+I had stocked up on about ten bananas from the Mathey dining hall the day before, partly because I suspected I wouldn't be able to get any food during the exam. As it turned out, ten bananas were nowhere near enough, but I'll get to that.
 
 The exam was on Saturday, December 5, 2026, at 11:00 a.m. in Robertson Hall 100 (Arthur Lewis Auditorium). I arrived at around 10:30 a.m. and quickly settled in.
 
@@ -21,15 +21,15 @@ I was somewhat nervous. It had been a while since I'd last sat for a competition
 
 My preparation had been fairly modest. By *preparation*, I essentially mean working through A1 and B1 (occasionally A2 or B2, and I think I even attempted a B5 once, hehe) from most previous years. My main objective was to become comfortable enough with these problems that I could reliably solve each of them in at most 40 minutes.
 
-So I was reasonably confident I wouldn't score zero. That may not sound like much, but the median score the year before was 2 out of 120, hehe. That morning, while writing in my journal, I had set myself a target of at least 25 points.
+So I was reasonably confident I wouldn't score zero. That may not sound like much, but the median score the year before was 2 out of 120. That morning, while writing in my journal, I had set myself a target of at least 25 points.
 
 ### Session A, 11:00 a.m. to 12:30 p.m.
 
-I was so glad when I saw that A1 was a number theory problem. I knew I would be able to get it done fairly quickly, and I ended up completing the solution in about 30 minutes.
+I was so glad when I saw that [A1](#a1) was a number theory problem. I knew I would be able to get it done fairly quickly, and I ended up completing the solution in about 30 minutes.
 
 The problem was about the differences between elements of a certain set of integers. I showed that all such differences are multiples of 3, and then gave a construction showing that every positive multiple of 3 actually occurs. That makes the answer 675.
 
-With A1 out of the way, I spent the remainder of the session on A2.
+With A1 out of the way, I spent the remainder of the session on [A2](#a2).
 
 A2 asks how many sign patterns are possible for eleven nonzero numbers satisfying two linear equations. I tried to construct an argument directly for the case $n=11$, and my reasoning led me to
 
@@ -37,7 +37,7 @@ $$2^{11}-6.$$
 
 This wasn't entirely unreasonable at first glance. For $n=3$ the count is $2=2^3-6$, so a general $2^n-6$ seemed plausible.
 
-However, something about the answer didn't sit right with me. After testing $n=4$, where the count is 8 and not $2^4-6=10$, I began to suspect that the correct expression was actually
+However, something about the answer didn't sit right with me. So I tested $n=4$. The count there is 8, and not $2^4-6=10$. After that, I began to suspect that the correct expression was actually
 
 $$2^n-2n.$$
 
@@ -47,7 +47,9 @@ $$2^{11}-22=2026,$$
 
 which, of course, looked rather suspiciously appropriate for a competition taking place in 2026. In my experience, competition problems in general occasionally have these amusing coincidences, where the setters try to work the year, or something related to it, into the answer. So I became increasingly convinced that I was onto something.
 
-I started thinking about how to prove it in general, perhaps by induction. Unfortunately, this realisation came with only about ten minutes left in the session. I couldn't find a satisfactory argument in time and ultimately submitted my incorrect $2^{11}-6$ solution. And 2026 was the right answer.
+I started thinking about how to prove it in general, perhaps by induction. Unfortunately, this realisation came with only about ten minutes left in the session. I couldn't find a satisfactory argument in time, and ultimately submitted my $2^{11}-6$ solution.
+
+And 2026 was the right answer.
 
 Pain. ToT. (That's me crying, by the way.)
 
@@ -57,7 +59,7 @@ Then came a 15-minute break before the next session.
 
 ### Session B, 12:45 p.m. to 2:15 p.m.
 
-B1 was a probability question about coin flips that came down to a binomial sum. I quickly figured out that the main task was to evaluate
+[B1](#b1) was a probability question about coin flips that came down to a binomial sum. I quickly figured out that the main task was to evaluate
 
 $$\sum_{k=0}^{\lfloor n/4\rfloor}\binom n{4k}$$
 
@@ -69,9 +71,11 @@ Unfortunately, my calculations were much, much longer than they needed to be. I 
 
 ToT.
 
-I then moved on to B2. I suspected that the trivial solutions, $(r,r)$ and $(r,1)$, were the only ones. That turned out to be correct, but despite trying a number of approaches, I couldn't prove it.
+I then moved on to [B2](#b2). It defines two sequences using positive integers $r$ and $s$, and asks for which pairs $(r,s)$ a term of the second sequence divides the matching term of the first. I suspected that the trivial solutions, $(r,r)$ and $(r,1)$, were the only ones. That turned out to be correct, but despite trying a number of approaches, I couldn't prove it.
 
-I didn't even attempt B3, which, in hindsight, was probably a mistake. At the time I genuinely felt I had no useful machinery for it. Besides, it was B3, and anyone familiar with olympiad or Putnam-style competitions knows that the later problems are usually considerably more difficult.
+Then there was [B3](#b3). You have a family of sets whose overlaps are all small, and you have to show that one of the sets has at most three elements.
+
+I didn't even attempt it, which, in hindsight, was probably a mistake. At the time I genuinely felt I had no useful machinery for it. Besides, it was B3, and anyone familiar with olympiad or Putnam-style competitions knows that the later problems are usually considerably more difficult.
 
 ### The long break, 2:15 p.m. to 4:00 p.m.
 
@@ -85,29 +89,27 @@ Probably not the most productive use of the break.
 
 ### Session C, 4:00 p.m. to 5:30 p.m.
 
-C1 looked painfully easy almost immediately. It asks how many ways you can choose five integer exponents, within given bounds, so that a product of factorials equals 1. Once I wrote down the relevant equations and simplified them using the given bounds, it was essentially a casework exercise. The answer is 17751, and I was fairly confident about this one.
+[C1](#c1) looked painfully easy almost immediately. It asks how many ways you can choose five integer exponents, within given bounds, so that a product of factorials equals 1. Once I wrote down the relevant equations and simplified them using the given bounds, it was essentially a casework exercise. The answer is 17751, and I was fairly confident about this one.
 
 By this point, though, my headache was noticeably worse, and I was beginning to feel the effects of the long day.
 
-C2 was a completely different story. I had absolutely no clue what to do.
+[C2](#c2) was a completely different story. You are given some distinct positive numbers $r_1,\dots,r_n$, and you have to show that a single $x>0$ puts all the values $\sin(e^{r_ix})$ in increasing order. I had absolutely no clue what to do.
 
 I tried Taylor expansions and looked for clever ways of converting the expressions $\sin(e^{r_ix})$ into polynomial bounds. My hope was to use these bounds to constrain the possible values of $x$, and then perhaps to establish the result by induction, recursively updating the bounds on $x$.
 
 Unfortunately, I couldn't even get past the first step. Lol. I eventually abandoned the problem.
 
-For C3, a few possible directions came to mind: Ramsey theory, the pigeonhole principle, and perhaps some probabilistic arguments. However, I couldn't turn any of these ideas into anything useful.
+[C3](#c3) takes a large triangle tiled with small ones and colours every vertex black or white. You have to find a long path that stays on one colour. A few possible directions came to mind: Ramsey theory, the pigeonhole principle, and perhaps some probabilistic arguments. However, I couldn't turn any of these ideas into anything useful.
 
 I was mentally exhausted at this point. I tried to take a nap during the 15-minute break, in the hope that it would ease my headache and restore some of my energy. I also finished the last of my bananas.
-
-ToT.
 
 ### Session D, 5:45 p.m. to 7:15 p.m.
 
 I'm not going to lie: I had very little left mentally in the tank by this point.
 
-Consequently, I missed out on solving what was, in hindsight, a fairly accessible D1. My main difficulty was constructing the correct recurrence relation. Painfully, I was able to do this almost immediately the following morning, when I woke up feeling refreshed and revisited the problem.
+Consequently, I missed out on solving what was, in hindsight, a fairly accessible [D1](#d1). It has squares sitting side by side under the curve $xy=1$, and asks for the sum of a series built from their side lengths. My main difficulty was constructing the correct recurrence relation. I couldn't get it to work.
 
-D2 is about $S_k(n)$, the number of ways to write $n$ as an ordered sum of $k$ integer squares, and the greatest common divisor $d$ of $S_k(1),S_k(2),S_k(3),\dots$. I started with $S_k(1)=2k$, which immediately shows that $d$ divides $2k$.
+[D2](#d2) is about $S_k(n)$, the number of ways to write $n$ as an ordered sum of $k$ integer squares, and the greatest common divisor $d$ of $S_k(1),S_k(2),S_k(3),\dots$. I started with $S_k(1)=2k$, which immediately shows that $d$ divides $2k$.
 
 After testing a few small cases by hand, I initially conjectured that $d$ was exactly $2k$. Testing a bit more showed that $d$ seemed to consist entirely of powers of 2. This led me to conjecture that
 
@@ -131,15 +133,25 @@ Unfortunately, the congruence is not always true. It holds for every $k$ up to 1
 
 As for D3, I didn't even read it.
 
+### 7:15 p.m.
+
+And then, just like that, it was over. Four sessions, twelve problems, about ten bananas and one stubborn headache later, I was free.
+
+I didn't hang around. I skidaddled straight to the Mathey dining hall, the very place the bananas had come from, and grabbed myself a hearty meal. Actual food, finally!
+
+Then I went immediately to bed.
+
 ## After the exam
 
 ### The following morning
 
-Besides finding the D1 recurrence, I looked at D2 again and realised that the term
+One hearty meal and one night of sleep later, I woke up feeling refreshed and went back to D1. Painfully, I was able to construct the recurrence almost immediately.
+
+Then I looked at D2 again and realised that the term
 
 $$S_k(p^a),\qquad\text{where }p^a\text{ is the largest power of }p\text{ dividing }k,$$
 
-was precisely what I had been looking for! That was a frustrating realisation.
+was precisely what I had been looking for! I had even tried $S_k(p)$ during the exam. That was a frustrating realisation.
 
 ### A friend and D2
 
@@ -147,21 +159,23 @@ About three days later, a friend of mine, a graduate student, came up with a rem
 
 Sigh.
 
+I've included it as a second proof under [D2](#d2).
+
 ### A classmate and C1
 
 A prospective math major came up with a really beautiful geometric interpretation of C1. Once you solve the equations, everything depends on just two of the exponents, $c$ and $e$. They represented the possibilities as points of a $101\times201$ lattice grid and observed that the non-solutions form two symmetric triangles cut out of the corners.
 
 ![Lattice grid with two symmetric triangles of non-solutions cut off opposite corners](/images/putnam-2026/c1-grid.svg)
 
-Each triangle contains $1+2+\dots+50=1275$ lattice points, so the count is
-
-$$101\cdot201-2\cdot1275=17751.$$
-
-I found this particularly elegant. I had solved C1 with equations and casework, and seen geometrically, the same count becomes much more transparent.
+So all you have to do is count the grid and take away the two triangles. I found this particularly elegant. I had solved C1 with equations and casework, and seen geometrically, the same count becomes much more transparent. The details are under [C1](#c1).
 
 ### B3, the one I skipped
 
-Looking at B3 afterwards, I realised that a proof by contradiction immediately gives a useful bound on the sizes of certain intersections. I did eventually find a solution, and the key was to represent the sets by incidence vectors. Ironically, that was something in my Combinatorics course this very semester, lol. So I did have useful machinery for B3 after all.
+Remember B3, the one I had no useful machinery for?
+
+Looking at it afterwards, I realised that a proof by contradiction immediately gives a useful bound on the sizes of certain intersections. I did eventually find [a solution](#b3), and the key was to represent the sets by incidence vectors. Ironically, that was something in my Combinatorics course this very semester, lol.
+
+So I did have useful machinery for B3 after all.
 
 ## The problems
 
@@ -171,9 +185,7 @@ The full statements are in [the exam PDF](https://kskedlaya.org/putnam-archive/2
 
 **The problem.** *Let $S$ be the set of integers $(3a-1)(3b-1)$ with $a,b$ positive integers. How many of $1,2,\dots,2026$ are a difference of two elements of $S$?*
 
-**What I tried.** Work modulo $3$, then look for a construction. It took about 30 minutes.
-
-**What I handed in.** A complete solution.
+**In the exam.** I worked modulo $3$, then looked for a construction. It took about 30 minutes, and I handed in a complete solution.
 
 **My solution.** The answer is $675$.
 
@@ -198,9 +210,7 @@ So the integers that work are exactly the multiples of $3$, and there are $\lflo
 
 **The problem.** *Nonzero reals $x_1,\dots,x_{11}$ satisfy $\sum x_i=0$ and $\sum i\,x_i=0$. How many patterns of signs are possible?*
 
-**What I tried.** A direct argument for $11$ variables, then small cases, which led me to $2^n-2n$ with about ten minutes left.
-
-**What I handed in.** $2^{11}-6$, which is wrong.
+**In the exam.** I tried a direct argument for $11$ variables and handed in $2^{11}-6$, which is wrong. Small cases led me to $2^n-2n$, but with only about ten minutes left.
 
 **Where $2^{11}-6$ came from.** I could not keep my scratch work, so this is from memory. There are $2^{11}$ sign patterns, and some are easy to rule out.
 
@@ -260,9 +270,7 @@ and for $n=11$ this is $2048-22=2026$.
 
 **The problem.** *Flip a fair coin $n$ times. For which $n$ is the probability $P_n$ that the number of heads is a multiple of $4$ exactly $\frac14$?*
 
-**What I tried.** A roots of unity filter. I did not realise that the fourth roots of unity are simply $1,-1,i,-i$. Instead I worked with $1,\omega,\omega^2,\omega^3$ and used $1+\omega+\omega^2+\omega^3=0$ to simplify things.
-
-**What I handed in.** A complete solution, with calculations much, much longer than they needed to be.
+**In the exam.** I used a roots of unity filter, but carried $\omega$ through everything instead of its actual value. I handed in a complete solution, the long way round.
 
 **My solution.** This is the same argument with the actual values put in. The answer is all $n\equiv2\pmod4$.
 
@@ -301,9 +309,7 @@ The real part is $0$ only when $r=2$. Hence $P_n=\frac14$ if and only if $n\equi
 
 **The problem.** *Let $a_0=b_0=0$, $a_n=r^2a_{n-1}+1$ and $b_n=rs\,b_{n-1}+1$. For which positive integers $(r,s)$ is there an $n\ge2$ with $b_n\mid a_n$?*
 
-**What I tried.** I suspected that the trivial pairs $(r,r)$ and $(r,1)$ were the only ones, and tried a number of approaches.
-
-**What I handed in.** No proof.
+**In the exam.** I suspected that the trivial pairs $(r,r)$ and $(r,1)$ were the only ones. That is correct, but I had no proof to hand in.
 
 **Post-exam solution.** The answer is exactly the pairs with $r=s$ or $s=1$.
 
@@ -345,11 +351,9 @@ But $0<r-s<rs+1$, a contradiction.
 
 **The problem.** *$F$ is a family of $n$ distinct nonempty subsets of $\{1,\dots,n\}$ with $|S\cap T|\le\frac79\cdot\frac{|S||T|}n$ for all distinct $S,T\in F$. Show that some set in $F$ has at most three elements.*
 
-**What I tried.** Nothing in the exam, which in hindsight was a mistake.
+**In the exam.** I skipped it.
 
-**What I handed in.** Nothing.
-
-**Post-exam solution.** The idea is to represent the sets by incidence vectors. Ironically, this was something in my Combinatorics course this semester.
+**Post-exam solution.** The idea is to represent the sets by incidence vectors.
 
 Suppose, for contradiction, that every set in $F$ has at least $4$ elements.
 
@@ -385,9 +389,7 @@ a contradiction. So some set in $F$ has at most three elements.
 
 **The problem.** *How many quintuples $(a,b,c,d,e)$ of integers from $-100$ to $100$ satisfy $(2!)^a(3!)^b(4!)^c(5!)^d(6!)^e=1$?*
 
-**What I tried.** Write down the equations for the exponents, simplify them with the bounds, and finish by casework.
-
-**What I handed in.** A complete solution.
+**In the exam.** I wrote down the equations for the exponents, simplified them with the bounds, and finished by casework. I handed in a complete solution.
 
 **My solution.** The answer is $17751$. We have
 
@@ -418,23 +420,19 @@ In both cases there are $201-|c|$ values, so the total is
 
 $$\sum_{c=-50}^{50}(201-|c|)=101\cdot201-2(1+2+\dots+50)=20301-2550=17751.$$
 
-**Another way.** This is my classmate's geometric count, from the "After the exam" section. The pairs $(c,e)$ with $|c|\le50$ and $|e|\le100$ form a $101\times201$ grid, and the condition $|c+e|\le100$ cuts two triangles off opposite corners. They are swapped by $(c,e)\mapsto(-c,-e)$, so they contain equally many points. In the top right one, the column $c=j$ contains the points with $100-j<e\le100$, which is $j$ points. So each triangle contains $1+2+\dots+50=1275$ points, and the count is $20301-2\cdot1275=17751$.
+**Another way.** This is my classmate's geometric count. The picture is in [After the exam](#after-the-exam). The pairs $(c,e)$ with $|c|\le50$ and $|e|\le100$ form a $101\times201$ grid, and the condition $|c+e|\le100$ cuts two triangles off opposite corners. They are swapped by $(c,e)\mapsto(-c,-e)$, so they contain equally many points. In the top right one, the column $c=j$ contains the points with $100-j<e\le100$, which is $j$ points. So each triangle contains $1+2+\dots+50=1275$ points, and the count is $20301-2\cdot1275=17751$.
 
 ### C2
 
 **The problem.** *Given distinct positive reals $r_1,\dots,r_n$, prove that some $x>0$ satisfies $\sin(e^{r_1x})<\sin(e^{r_2x})<\dots<\sin(e^{r_nx})$.*
 
-**What I tried.** Taylor expansions, to turn the sines into polynomial bounds and narrow the range of $x$ by induction. I could not get past the first step.
-
-**What I handed in.** No solution.
+**In the exam.** I tried to turn the sines into polynomial bounds with Taylor expansions, but couldn't get past the first step. I had no solution to hand in.
 
 ### C3
 
 **The problem.** *A triangle of side $n$ is tiled with $n^2$ unit triangles, and each vertex is black or white. Show that some path along the edges, with all its vertices the same colour, visits at least $\lceil2n/3\rceil+1$ vertices without repeating any.*
 
-**What I tried.** Ramsey theory, the pigeonhole principle and probabilistic arguments. None of them led anywhere useful.
-
-**What I handed in.** No solution.
+**In the exam.** I thought about Ramsey theory, the pigeonhole principle and probabilistic arguments. None of them led anywhere useful, and I had no solution to hand in.
 
 ### D1
 
@@ -442,9 +440,7 @@ $$\sum_{c=-50}^{50}(201-|c|)=101\cdot201-2(1+2+\dots+50)=20301-2550=17751.$$
 
 ![Squares side by side on the x-axis, each with its top right corner on the curve xy = 1](/images/putnam-2026/d1-squares.svg)
 
-**What I tried.** I looked for a recurrence for the $s_i$ but could not construct the right one. I found it the following morning.
-
-**What I handed in.** No solution.
+**In the exam.** I looked for a recurrence for the $s_i$ but couldn't construct the right one. I had no solution to hand in.
 
 **Post-exam solution.** The sum is $1$.
 
@@ -470,9 +466,7 @@ Hence the series converges and its sum is $1$.
 
 **The problem.** *Let $S_k(n)$ be the number of integer solutions of $x_1^2+\dots+x_k^2=n$, and let $d$ be the greatest common divisor of $S_k(1),S_k(2),\dots$ Prove that $d-1$ divides the sum of the divisors of $k$.*
 
-**What I tried.** I first conjectured $d=2k$, then corrected it to $d=2^{v_2(k)+1}$. I showed that this divides every $S_k(m)$, but could not rule out odd primes. I also chased $S_k(k)\equiv2^k\pmod{2k}$, which would have finished the problem but fails at $k=12$.
-
-**What I handed in.** A shaky write-up, with some handwaving towards the end.
+**In the exam.** I had the right value, $d=2^{v_2(k)+1}$, and showed that it divides every $S_k(m)$. I couldn't rule out odd primes, so I handed in a shaky write-up.
 
 **Post-exam solution.** Write $k=2^vu$ with $u$ odd.
 
@@ -542,26 +536,30 @@ I also think my preparation did its job in one important respect: I was comforta
 
 ### What I'd do differently
 
-First, I should have taken my physical preparation more seriously. I ought to have eaten an actual meal during the long break and made a more deliberate effort to conserve my mental stamina. By the final session, fatigue was clearly affecting my ability to think. Missing D1 because of a recurrence relation that I could produce almost effortlessly the following morning was a particularly painful illustration of this.
+The most obvious thing is food. I ought to have eaten an actual meal during the long break and made a more deliberate effort to conserve my mental stamina. By the final session, fatigue was clearly affecting my ability to think, and D1 was a particularly painful illustration of this. Tapping out towards the end isn't something I want to accept as inevitable, so I'm deliberately working on my stamina before next year.
 
-Second, I should have been more deliberate about simplifying my work. In B1 I had the right idea, but I never stopped to ask what the fourth roots of unity actually were.
+Not everything can be blamed on the bananas, though. In B1 I had the right idea, but I never stopped to ask what the fourth roots of unity actually were. A minute spent simplifying would have saved me a lot of writing.
 
-Third, I should have attempted B3. Even if I couldn't have solved it, a few minutes spent exploring the problem might have revealed something useful. My tendency to dismiss later problems because of their position on the paper is worth addressing. At the very least, I should read every problem, D3 included.
+Then there is B3, which I never gave a chance. Even if I couldn't have solved it, a few minutes spent exploring the problem might have revealed something useful. My tendency to dismiss later problems because of their position on the paper is worth addressing. At the very least, I should read every problem, D3 included.
 
-I also want to be more systematic about small cases. I think I should make a habit of checking at least five of them, whenever feasible, before settling on a conjecture. A2 is a good reminder of why this matters. Testing $n=4$ is what exposed my wrong answer, and if I had done it earlier, I would have had more than ten minutes to look for a proof. D2 taught the same lesson twice: a few more cases corrected my first conjecture, but the congruence I got stuck on survives all the way to $k=11$. Small cases can kill a wrong idea, but they can't prove a right one.
+With the problems I did attempt, I want to be more systematic about small cases. I think I should make a habit of checking at least five of them, whenever feasible, before settling on a conjecture. A2 is a good reminder of why this matters. If I had tested $n=4$ earlier, I would have had more than ten minutes to look for a proof.
 
-Finally, D2 highlighted something else. I generally like experimenting with different representations of a problem, but somehow I failed to consider generating functions, despite being familiar with the technique. I need to become better at recognising when a familiar tool might be useful, rather than becoming too attached to the first approach that seems promising.
+D2 taught me the other side of that lesson. A few more cases corrected my first conjecture, but the congruence I got stuck on survives all the way to $k=11$. Small cases can kill a wrong idea, but they can't prove a right one.
+
+D2 also showed me how easily I get attached to the first approach that seems promising. I generally like experimenting with different representations of a problem, and yet I somehow failed to consider generating functions. I need to become better at recognising when a familiar tool might be useful.
 
 ### What I'm working on for next year
 
-My main priority is expanding my mathematical toolbox. I want to become more comfortable with techniques beyond the relatively standard ones I relied on this year. This means spending more time exploring different representations of problems, developing a broader collection of useful theorems and techniques, and practising problems that require more than the usual A1/A2/B1/B2 toolkit. My classmate's picture for C1 and my friend's generating function for D2 were both nice reminders of how much a second perspective can help.
+My main priority is expanding my mathematical toolbox. I'm currently getting more comfortable with techniques beyond the relatively standard ones I relied on this year. That means building a broader collection of useful theorems and techniques, and practising problems that require more than the usual A1/A2/B1/B2 toolkit. I'm also spending more time looking at the same problem in different ways. My classmate's picture for C1 and my friend's generating function for D2 were both nice reminders of how much a second perspective can help.
 
-I also need to strengthen my calculus and analysis foundations. A3 was a particularly stark reminder that my current toolkit in these areas isn't enough for the range of problems I want to tackle. I don't want my preparation to be so heavily concentrated in number theory and combinatorics that I become helpless when a problem calls for analysis.
+I'm also strengthening my calculus and analysis foundations, so that my preparation isn't so heavily concentrated in number theory and combinatorics that I become helpless when a problem like A3 comes along.
 
-I want to work deliberately on my mental stamina as well. Tapping out towards the end because of fatigue isn't something I want to accept as inevitable.
-
-Finally, I need to adjust my preparation to the new format. Rather than concentrating almost exclusively on the earlier problems, I want to practise across the full range of difficulty. This probably means designing more realistic mock exams that force me to manage my time, energy and attention across all four sessions.
+At the same time, I'm adjusting my preparation to the new format. Rather than concentrating almost exclusively on the earlier problems, I'm practising across the full range of difficulty. I'm also designing more realistic mock exams that force me to manage my time, energy and attention across all four sessions.
 
 Overall, I'm reasonably satisfied with this year's experience. I came back after missing the previous year, I believe I reached the target I had set for myself, and, perhaps more importantly, I identified several weaknesses in both my mathematical approach and my exam strategy.
 
 There is quite a bit of work to do before next year.
+
+---
+
+*Note: I made some edits to this post after December 29, for better organization and less clutter, as I value simplicity and clarity in most things. The content is still very much the same, however.*
