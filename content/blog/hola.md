@@ -9,7 +9,7 @@ videoLabel: "Mofi saying hello"
 summary: "A short hello, and what this blog is for."
 ---
 
-Outside math, coding and sleep, I like manhwa, chess, knitting, soccer and the gym.
+Outside math, coding and sleep, I like manhwa, chess, crocheting, soccer and the gym.
 
 This blog is mostly a place for me to reflect.
 
