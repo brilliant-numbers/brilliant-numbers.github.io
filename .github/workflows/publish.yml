@@ -4,6 +4,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    # Rebuild just after midnight, Princeton time, so posts dated that day appear.
+    # Times are in UTC: hour 5 covers winter, hour 4 covers summer.
+    # Several tries, because GitHub can start these late or skip one.
+    - cron: "2,12,27,47 4,5 * * *"
 
 permissions:
   contents: read
